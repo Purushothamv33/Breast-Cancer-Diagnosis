@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/35917449/README.1.md)
+(https://github.com/user-attachments/files/35917449/README.1.md)
 # Breast Cancer Diagnosis: Model Comparison
 
 A small, reproducible machine learning project that classifies breast tumours as malignant or benign using the Wisconsin Breast Cancer dataset (bundled with scikit-learn, no download needed).
